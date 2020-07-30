@@ -1,0 +1,10 @@
+{
+    "name": "marca/code",
+    "authors": [{
+        "name": "Marc-Alban",
+        "email": "contact@example.com"
+    }],
+    "require": {
+        "filp/whoops": "^2.7"
+    }
+}
