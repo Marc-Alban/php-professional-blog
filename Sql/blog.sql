@@ -98,9 +98,9 @@ CREATE TABLE IF NOT EXISTS `user` (
 --
 
 INSERT INTO `user` (`idUser`, `userName`, `email`, `passwordUser`, `activated`, `userType`, `dateCreation`) VALUES
-(10, 'Élodie', 'user1@example.com', '$2y$10$D9OHhPa.V5WU1E8hFgtyVe2z0RWH5sDJWYxWPFG6BpLA2KU4CT9Eu', 0, 'Utilisateur', '2020-11-30 11:10:37'),
-(11, 'jean-marc', 'user2@example.com', '$2y$10$Mk3sePZJCD9DM.xyf45YAOdok7zDWSbIEfeSWsDX2JwnXWLhVU0ni', 1, 'Admin', '2020-11-30 14:49:34'),
-(12, 'Toto76', 'user3@example.com', '$2y$10$P9gCi8q56a6v4qc1Lv1p1OxnAFIgUs4ppIxDUXjcCkeGnOObPXMiW', 1, 'Admin', '2020-12-01 08:09:04');
+(10, 'Alice', 'user1@example.com', '$2y$10$D9OHhPa.V5WU1E8hFgtyVe2z0RWH5sDJWYxWPFG6BpLA2KU4CT9Eu', 0, 'Utilisateur', '2020-11-30 11:10:37'),
+(11, 'Bob', 'user2@example.com', '$2y$10$Mk3sePZJCD9DM.xyf45YAOdok7zDWSbIEfeSWsDX2JwnXWLhVU0ni', 1, 'Admin', '2020-11-30 14:49:34'),
+(12, 'Charlie', 'user3@example.com', '$2y$10$P9gCi8q56a6v4qc1Lv1p1OxnAFIgUs4ppIxDUXjcCkeGnOObPXMiW', 1, 'Admin', '2020-12-01 08:09:04');
 
 --
 -- Contraintes pour les tables déchargées
