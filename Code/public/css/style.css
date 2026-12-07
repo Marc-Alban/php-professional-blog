@@ -8,6 +8,37 @@ body {
     background: #000;
 }
 
+/* ---- Design refinements ---- */
+
+h1,
+h2,
+h3 {
+    font-weight: 700;
+}
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid rgba(233, 94, 56, 0.45);
+    outline-offset: 2px;
+}
+
+.postPublicationHome {
+    display: block;
+    transition: transform 0.15s ease-in-out;
+}
+
+.postPublicationHome:hover {
+    transform: translateY(-3px);
+}
+
+.datePost {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.875rem;
+}
+
 .footer {
     padding: 5rem 0;
     background-color: #fff;

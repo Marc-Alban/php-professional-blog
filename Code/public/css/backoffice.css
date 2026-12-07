@@ -127,3 +127,42 @@ hr {
         left: unset;
     }
 }
+
+
+/* ---- Design refinements ---- */
+
+h1,
+h2,
+h3 {
+    font-weight: 700;
+}
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid rgba(233, 94, 56, 0.4);
+    outline-offset: 2px;
+}
+
+.table {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+.table .btn {
+    padding: 0.35rem 0.75rem;
+    box-shadow: none;
+}
+
+.mainbox {
+    background-color: #fff;
+    border-radius: 0.375rem;
+    padding: 1.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
