@@ -80,7 +80,7 @@ final class Router
         //View
         $this->view = new View($this->session);
         //Mail
-        $this->mail = new Mail($this->request, $this->view);
+        $this->mail = new Mail($this->request, $this->view, $this->configProperties);
         //Repository
         $this->commentRepository = new CommentRepository($this->database);
         $this->postRepository = new PostRepository($this->database);

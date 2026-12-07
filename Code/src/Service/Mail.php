@@ -13,10 +13,12 @@ final class Mail
     private $success = null;
     private Request $request;
     private View $view;
-    public function __construct(Request $request, View $view)
+    private ConfigProperties $configProperties;
+    public function __construct(Request $request, View $view, ConfigProperties $configProperties)
     {
         $this->request = $request;
         $this->view = $view;
+        $this->configProperties = $configProperties;
     }
     /**
      * Send a mail with the function php mail()
@@ -29,7 +31,7 @@ final class Mail
         $entete .= 'Content-type: text/html; charset=utf-8' . "\r\n";
         $entete .= 'From: ' . $this->request->getPost()->getName('mail') . "\r\n";
         $message = $this->view->renderMail(['name'=>$this->request->getPost()->getName('name'),'lastName'=>$this->request->getPost()->getName('lastName'),'mail'=>$this->request->getPost()->getName('mail'),'message'=>$this->request->getPost()->getName('message')]);
-        mail('contact@example.com', 'E-mail envoyé du site DevDark', $message, $entete);
+        mail($this->configProperties->getContactEmail(), 'E-mail envoyé du site DevDark', $message, $entete);
     }
     /**
      * Check the email to avoid errors
