@@ -36,7 +36,10 @@
 											<a href="/?page=updatePostBack&id={{posts.idPost}}">Modifier</a>
 										</td>
 										<td>
-											<a href="/?page=deletePostBack&perpage=1&id={{posts.idPost}}">Supprimer</a>
+											<form method="post" action="/?page=deletePostBack&perpage=1&id={{posts.idPost}}" class="d-inline">
+												<input type="hidden" name="token" value="{{session.token}}">
+												<button type="submit" class="btn btn-sm btn-outline-danger">Supprimer</button>
+											</form>
 										</td>
 									</tr>
 								{% endfor %}

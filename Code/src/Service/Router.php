@@ -96,7 +96,7 @@ final class Router
         $this->frontPostController = new FrontPostController($this->postManager, $this->view);
         $this->frontUserController = new FrontUserController($this->userManager, $this->view, $this->token, $this->session, $this->request);
         //Controller - Back
-        $this->backCommentController = new BackCommentController($this->commentManager, $this->view, $this->session);
+        $this->backCommentController = new BackCommentController($this->commentManager, $this->view, $this->session, $this->token);
         $this->backPostController = new BackPostController($this->postManager, $this->view, $this->token, $this->session, $this->request);
         $this->backUserController = new BackUserController($this->userManager, $this->view, $this->token, $this->session, $this->request);
     }

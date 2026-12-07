@@ -82,6 +82,7 @@ final class BackPostController
             header('Location: /?page=allPostsBack&perpage=1');
             exit();
         }
+        $this->session->setSession('token', $this->token->createSessionToken());
         $post = $this->postManager->paginationPost($perpage);
         $this->view->render('backoffice', 'allPostsBack', ['post' => $post]);
     }
@@ -153,6 +154,9 @@ final class BackPostController
         $postBbd = $this->postManager->findPostByIdPost($idPost);
         if (($this->userSession === null && $this->adminSession === null) || $this->userSession !== null) {
             header('Location: /?page=login');
+            exit();
+        } elseif ($this->token->compareTokens($this->session->getSessionName('token'), $this->request->getPost()->getName('token')) !== false) {
+            header('Location: /?page=allPostsBack&perpage=1');
             exit();
         } elseif (!is_int($perpage) || empty($perpage) || !is_int($perpage) || empty($perpage) || empty($idPost) || $postBbd === null || $idPost !== $postBbd->getIdPost()) {
             header('Location: /?page=allPostsBack&perpage=1');

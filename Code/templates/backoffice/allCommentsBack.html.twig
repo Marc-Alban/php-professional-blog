@@ -34,7 +34,12 @@
 								<td scope="row">{{comment.content|raw}}</td>
 								<td scope="row" ><a href='/?page=post&id={{comment.PostId}}' class="text-dark">{{comment.PostId - 1}}</a></td>
 								<td><a href="/?page=valideCommentBack&perpage={{data.paginationComments.current}}&id={{comment.idComment}}" class="linkHover">Valider</a></td>
-								<td><a href="/?page=deleteCommentBack&perpage={{data.paginationComments.current}}&id={{comment.idComment}}" class="linkHover">Supprimer</a></td>
+								<td>
+								<form method="post" action="/?page=deleteCommentBack&perpage={{data.paginationComments.current}}&id={{comment.idComment}}" class="d-inline">
+									<input type="hidden" name="token" value="{{session.token}}">
+									<button type="submit" class="btn btn-sm btn-outline-danger">Supprimer</button>
+								</form>
+							</td>
 							</tr>
 							{% endif %}
 						{% endfor %}
