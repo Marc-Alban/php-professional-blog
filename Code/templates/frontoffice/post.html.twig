@@ -1,4 +1,4 @@
-{% extends "frontoffice/layout.html.twig" %}
+﻿{% extends "frontoffice/layout.html.twig" %}
 {% block title %}
 	{% if data.post %}
 		{{data.post.title|raw }}
@@ -87,7 +87,7 @@
 				</div>
 			{% else %}
 				<div class="container">
-					<div class="raw">
+					<div class="row">
 						<p>Connectez-vous pour mettre un commentaire:
 						</p>
 						<div class="btnConnexion">
@@ -99,7 +99,7 @@
 				</div>
 			{% endif %}
 			<div class="container">
-				<div class="raw">
+				<div class="row">
 					<div class="comments">
 						{% if data.comments %}
 							{% for text in data.comments %}
@@ -111,7 +111,7 @@
 										<div class="d-flex bd-highlight">
 											<p class="attribution p-2 bd-highlight">de
 												{{text.userName|raw}}
-												à
+												Ã 
 												{{text.dateCreation|date('H\\hi\\m')}}</p>
 										</div>
 									</div>
