@@ -9,9 +9,11 @@ services:
       - ./Code:/var/www/html
     depends_on:
       - db
+    command: bash -c "composer install --no-interaction --no-progress && apache2-foreground"
 
   db:
     image: mysql:8.0
+    command: --default-authentication-plugin=mysql_native_password
     environment:
       MYSQL_ROOT_PASSWORD: root
       MYSQL_DATABASE: blog
