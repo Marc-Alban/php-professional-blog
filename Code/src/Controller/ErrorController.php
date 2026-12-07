@@ -19,7 +19,7 @@ final class ErrorController
     public function errorServer(): void
     {
         header("HTTP/1.0 500 Internal Server Error");
-        $this->view->render('execption', 'error500', []);
+        $this->view->render('exception', 'error500', []);
     }
     /**
      * Error, if the page is not found
@@ -29,6 +29,6 @@ final class ErrorController
     public function notFound(): void
     {
         header("HTTP/1.0 404 Not Found");
-        $this->view->render('execption', 'error404', []);
+        $this->view->render('exception', 'error404', []);
     }
 }
